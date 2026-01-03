@@ -1,0 +1,6 @@
+In VS Code Under AI-Career-Coach Directory
+1. Open New Terminal (Terminal -> New Terminal)
+2. npm run dev 
+3. Open another Terminal (Terminal -> New Terminal)
+4. npx inngest-cli@latest dev
+
